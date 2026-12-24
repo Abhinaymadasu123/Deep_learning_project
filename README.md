@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📈 Dynamic Digital Advertising Platform Powered by Real-Time Vision AI
 
 ## 🧐 Problem Statement
@@ -185,3 +186,6 @@ python run.py --video_path .\videos\mall_people.mp4 --json_path "annotations.jso
 ------------------------------------------------------------------------
 
 
+=======
+# Deep_learning_project
+>>>>>>> 3a6c3e4b55c9d66f74bcaef68c79cb848dd594bc
